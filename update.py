@@ -16,6 +16,7 @@ for name in PLUGINS:
     zip_url = f"{base}/latest.zip"
     m.update({
         "RepoUrl": f"https://github.com/{OWNER}/{name}",
+        "IconUrl": f"https://raw.githubusercontent.com/{OWNER}/DalamudPlugins/main/images/{name}.png",
         "DownloadLinkInstall": zip_url,
         "DownloadLinkUpdate": zip_url,
         "DownloadLinkTesting": zip_url,

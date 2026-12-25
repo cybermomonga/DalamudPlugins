@@ -6,7 +6,7 @@ cybermomonga の Dalamud プラグインの配布用リポジトリです。
 |---|---|---|
 | <img src="images/Birkin.png" width="40"> | [Birkin](https://github.com/cybermomonga/Birkin) | リテイナー横断でアイテムを検索・整理 |
 | <img src="images/PerfOverlay.png" width="40"> | [PerfOverlay](https://github.com/cybermomonga/PerfOverlay) | FPS と Ping をオーバーレイ表示 |
-| <img src="images/SalvageCourier.png" width="40"> | [SalvageCourier](https://github.com/cybermomonga/SalvageCourier) | 潜水艦の沈没船アイテムを別アカウントのキャラへトレードで集約 |
+| <img src="images/SalvageCourier.png" width="40"> | [SalvageCourier](https://github.com/cybermomonga/SalvageCourier) | 潜水艦の沈没船アイテムとギルを別アカウントのキャラへトレードで集約 |
 | <img src="images/DresserTidy.png" width="40"> | [DresserTidy](https://github.com/cybermomonga/DresserTidy) | ミラージュドレッサーを整理（愛蔵品キャビネットへ移動・まとめて幻影化） |
 
 ## インストール

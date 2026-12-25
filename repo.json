@@ -56,12 +56,12 @@
   },
   {
     "Author": "cybermomonga",
-    "Name": "SalvageCourier",
-    "InternalName": "SalvageCourier",
-    "AssemblyVersion": "0.2.0.0",
+    "Name": "GilVacuum",
+    "InternalName": "GilVacuum",
+    "AssemblyVersion": "0.3.0.0",
     "Description": "送り手(複数キャラを順に巡回)と受け手(ワールド移動して受け取り)の2クライアントで協調し、沈没船の指輪/腕輪/耳飾り/首飾り(高級含む)と、指定額を残したギルをトレードで集約します。",
     "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/cybermomonga/SalvageCourier",
+    "RepoUrl": "https://github.com/cybermomonga/GilVacuum",
     "Tags": [
       "trade",
       "submarine"
@@ -71,12 +71,12 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "IconUrl": "https://raw.githubusercontent.com/cybermomonga/DalamudPlugins/main/images/SalvageCourier.png",
+    "IconUrl": "https://raw.githubusercontent.com/cybermomonga/DalamudPlugins/main/images/GilVacuum.png",
     "Punchline": "潜水艦の沈没船アイテムとギルを別アカウントのキャラへトレードで集約",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/cybermomonga/SalvageCourier/releases/latest/download/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/cybermomonga/SalvageCourier/releases/latest/download/latest.zip",
-    "DownloadLinkTesting": "https://github.com/cybermomonga/SalvageCourier/releases/latest/download/latest.zip",
+    "DownloadLinkInstall": "https://github.com/cybermomonga/GilVacuum/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/cybermomonga/GilVacuum/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/cybermomonga/GilVacuum/releases/latest/download/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false
   },

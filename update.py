@@ -2,7 +2,7 @@
 import json, urllib.request
 
 OWNER = "cybermomonga"
-PLUGINS = ["Birkin", "PerfOverlay", "SalvageCourier", "DresserTidy"]
+PLUGINS = ["Birkin", "PerfOverlay", "GilVacuum", "DresserTidy"]
 
 out = []
 for name in PLUGINS:

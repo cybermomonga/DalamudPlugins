@@ -58,7 +58,7 @@
     "Author": "cybermomonga",
     "Name": "GilVacuum",
     "InternalName": "GilVacuum",
-    "AssemblyVersion": "0.3.2.0",
+    "AssemblyVersion": "0.3.3.0",
     "Description": "送り手(複数キャラを順に巡回)と受け手(ワールド移動して受け取り)の2クライアントで協調し、沈没船の指輪/腕輪/耳飾り/首飾り(高級含む)と、指定額を残したギルをトレードで集約します。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/cybermomonga/GilVacuum",
